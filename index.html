@@ -1,0 +1,708 @@
+﻿<!DOCTYPE html> <!-- VERSÃO DO HTML (MAIS NOVA)-->
+
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DMP PRO</title>
+
+  <link rel="stylesheet" href="estilo.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">DMP PRO</div>
+  <button class="menu-toggle" aria-label="Abrir menu" type="button">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Serviços</a>
+    <a href="#planner">Planejar</a>
+    <a href="#ai">IA</a>
+    <a href="#catalog">Catálogo</a>
+    <a href="#projects">Projetos</a>
+    <a href="#about">Sobre</a>
+    <a href="#contact">Contato</a>
+  </nav>
+  <a class="btn-whatsapp" href="https://wa.me/5588921863394" target="_blank" rel="noreferrer">WhatsApp</a>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <span class="eyebrow">DMP PRO | MDF, móveis e painéis sob medida</span>
+    <h1>Projetos de móveis automáticos, acabamento premium e orçamento rápido.</h1>
+    <p>Planeje móveis, calcule material e escolha entre materiais prontos e atualizados diretamente no site.</p>
+    <div class="hero-buttons">
+      <a href="#planner" class="btn-primary">Criar meu móvel</a>
+      <a href="#catalog" class="btn-secondary">Ver catálogo atualizado</a>
+    </div>
+  </div>
+</section>
+
+<section class="materials-3d">
+  <div class="section-header">
+    <h2>Visualização 3D dos Materiais</h2>
+    <p>Explore nossos materiais em 3D e veja como ficam em diferentes ambientes.</p>
+  </div>
+  <div class="materials-showcase">
+    <div class="material-3d active" data-material="mdf-fosco">
+      <div class="material-preview">
+        <div class="material-cube">
+          <div class="face front"></div>
+          <div class="face back"></div>
+          <div class="face left"></div>
+          <div class="face right"></div>
+          <div class="face top"></div>
+          <div class="face bottom"></div>
+        </div>
+      </div>
+      <div class="material-info">
+        <h3>MDF Fosco 18mm</h3>
+        <p>Acabamento liso e resistente, ideal para móveis modernos.</p>
+        <div class="material-specs">
+          <span>Espessura: 18mm</span>
+          <span>Densidade: 720kg/m³</span>
+          <span>Resistência: Alta</span>
+        </div>
+      </div>
+    </div>
+    <div class="material-3d" data-material="melamina">
+      <div class="material-preview">
+        <div class="material-cube">
+          <div class="material-cube">
+            <div class="face front melamina-texture"></div>
+            <div class="face back melamina-texture"></div>
+            <div class="face left melamina-texture"></div>
+            <div class="face right melamina-texture"></div>
+            <div class="face top melamina-texture"></div>
+            <div class="face bottom melamina-texture"></div>
+          </div>
+        </div>
+      </div>
+      <div class="material-info">
+        <h3>Melamina Texturizada</h3>
+        <p>Superfície texturizada com alta resistência ao desgaste.</p>
+        <div class="material-specs">
+          <span>Espessura: 15mm</span>
+          <span>Densidade: 680kg/m³</span>
+          <span>Resistência: Muito Alta</span>
+        </div>
+      </div>
+    </div>
+    <div class="material-3d" data-material="ultra-premium">
+      <div class="material-preview">
+        <div class="material-cube">
+          <div class="face front ultra-shine"></div>
+          <div class="face back ultra-shine"></div>
+          <div class="face left ultra-shine"></div>
+          <div class="face right ultra-shine"></div>
+          <div class="face top ultra-shine"></div>
+          <div class="face bottom ultra-shine"></div>
+        </div>
+      </div>
+      <div class="material-info">
+        <h3>Ultra Premium</h3>
+        <p>Acabamento brilhante com proteção UV e resistência à umidade.</p>
+        <div class="material-specs">
+          <span>Espessura: 18mm</span>
+          <span>Densidade: 750kg/m³</span>
+          <span>Resistência: Máxima</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="material-controls">
+    <button class="material-btn active" data-target="mdf-fosco">MDF Fosco</button>
+    <button class="material-btn" data-target="melamina">Melamina</button>
+    <button class="material-btn" data-target="ultra-premium">Ultra Premium</button>
+  </div>
+</section>
+
+<section class="benefits">
+  <div class="card">
+    <h3>Projetos que convertem</h3>
+    <p>Templates prontos para móveis residenciais e corporativos, com rapidez e confiabilidade.</p>
+  </div>
+  <div class="card">
+    <h3>Materiais atualizados</h3>
+    <p>Catálogo com painéis, MDF e texturizados atualizados para 2026.</p>
+  </div>
+  <div class="card">
+    <h3>Simulação de material</h3>
+    <p>Estimativa automática de chapas e custo direto no projeto.</p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-header">
+    <h2>Nossos Serviços</h2>
+    <p>Soluções completas em MDF e móveis sob medida para residências e empresas.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <h3>Móveis Residenciais</h3>
+      <p>Armários, estantes, mesas e painéis para todos os ambientes da casa.</p>
+      <ul>
+        <li>Cozinhas planejadas</li>
+        <li>Dormitórios completos</li>
+        <li>Sala de estar</li>
+        <li>Escritórios em casa</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏢</div>
+      <h3>Móveis Corporativos</h3>
+      <p>Soluções para escritórios, lojas e ambientes comerciais.</p>
+      <ul>
+        <li>Estações de trabalho</li>
+        <li>Móveis para recepção</li>
+        <li>Armários para arquivo</li>
+        <li>Painéis divisórios</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <h3>Instalação e Montagem</h3>
+      <p>Serviço completo de instalação com equipe especializada.</p>
+      <ul>
+        <li>Montagem profissional</li>
+        <li>Instalação no local</li>
+        <li>Garantia de qualidade</li>
+        <li>Suporte pós-venda</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🎨</div>
+      <h3>Personalização</h3>
+      <p>Acabamentos e personalizações conforme seu gosto.</p>
+      <ul>
+        <li>Cores especiais</li>
+        <li>Texturas exclusivas</li>
+        <li>Medidas sob medida</li>
+        <li>Design personalizado</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="section-header">
+    <h2>Como Funciona</h2>
+    <p>Processo simples e transparente do projeto à entrega.</p>
+  </div>
+  <div class="process-grid">
+    <div class="process-step">
+      <div class="step-number">01</div>
+      <h3>Consulta Inicial</h3>
+      <p>Conversamos sobre suas necessidades e orçamento disponível.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-number">02</div>
+      <h3>Projeto 3D</h3>
+      <p>Criamos um projeto detalhado com visualização em 3D.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-number">03</div>
+      <h3>Aprovação</h3>
+      <p>Você aprova o projeto e fazemos os ajustes necessários.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-number">04</div>
+      <h3>Fabricação</h3>
+      <p>Produzimos seu móvel com materiais de alta qualidade.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-number">05</div>
+      <h3>Instalação</h3>
+      <p>Instalamos no local com nossa equipe especializada.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-number">06</div>
+      <h3>Garantia</h3>
+      <p>Garantia completa e suporte contínuo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="planner" id="planner">
+  <div class="section-header">
+    <h2>Configurador de Móveis Interativo</h2>
+    <p>Monte seu móvel personalizado escolhendo tipo, material, cores e tamanhos. Visualize em tempo real!</p>
+  </div>
+  <div class="configurator-container">
+    <div class="configurator-preview">
+      <div class="furniture-preview">
+        <div class="furniture-3d" id="furniture3d">
+          <div class="furniture-base">
+            <div class="shelf" id="shelf1"></div>
+            <div class="shelf" id="shelf2"></div>
+            <div class="shelf" id="shelf3"></div>
+            <div class="door" id="door1"></div>
+            <div class="door" id="door2"></div>
+          </div>
+        </div>
+      </div>
+      <div class="preview-controls">
+        <button class="control-btn" id="rotateLeft">↺</button>
+        <button class="control-btn" id="rotateRight">↻</button>
+        <button class="control-btn" id="zoomIn">+</button>
+        <button class="control-btn" id="zoomOut">-</button>
+      </div>
+    </div>
+    <div class="configurator-panel">
+      <div class="config-section">
+        <h3>1. Tipo de Móvel</h3>
+        <div class="option-grid">
+          <button class="option-btn active" data-type="armario">
+            <span>🏠</span>
+            <span>Armário</span>
+          </button>
+          <button class="option-btn" data-type="estante">
+            <span>📚</span>
+            <span>Estante</span>
+          </button>
+          <button class="option-btn" data-type="mesa">
+            <span>🪑</span>
+            <span>Mesa</span>
+          </button>
+          <button class="option-btn" data-type="painel">
+            <span>📺</span>
+            <span>Painel TV</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="config-section">
+        <h3>2. Material & Cor</h3>
+        <div class="material-selector">
+          <select id="materialSelect">
+            <option value="mdf-fosco">MDF Fosco</option>
+            <option value="melamina">Melamina</option>
+            <option value="texturizado">Texturizado</option>
+            <option value="ultra-premium">Ultra Premium</option>
+          </select>
+        </div>
+        <div class="color-selector">
+          <h4>Cores Disponíveis</h4>
+          <div class="color-options">
+            <button class="color-btn active" data-color="branco" style="background:#f8f8f8;"></button>
+            <button class="color-btn" data-color="carvalho" style="background:#d4a574;"></button>
+            <button class="color-btn" data-color="wenge" style="background:#3d2817;"></button>
+            <button class="color-btn" data-color="cinza" style="background:#808080;"></button>
+            <button class="color-btn" data-color="preto" style="background:#1a1a1a;"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="config-section">
+        <h3>3. Dimensões (cm)</h3>
+        <div class="dimension-controls">
+          <div class="dimension-group">
+            <label>Largura</label>
+            <input type="range" id="widthRange" min="60" max="300" value="120" step="10">
+            <span id="widthValue">120cm</span>
+          </div>
+          <div class="dimension-group">
+            <label>Altura</label>
+            <input type="range" id="heightRange" min="60" max="260" value="180" step="10">
+            <span id="heightValue">180cm</span>
+          </div>
+          <div class="dimension-group">
+            <label>Profundidade</label>
+            <input type="range" id="depthRange" min="30" max="120" value="45" step="5">
+            <span id="depthValue">45cm</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="config-section">
+        <h3>4. Acessórios</h3>
+        <div class="accessory-options">
+          <label class="checkbox-label">
+            <input type="checkbox" id="hasDrawers" checked>
+            <span>Gavetas</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="hasDoors" checked>
+            <span>Portas</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="hasShelves">
+            <span>Prateleiras</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="config-summary">
+        <h3>Resumo do Projeto</h3>
+        <div class="summary-details">
+          <p><strong>Tipo:</strong> <span id="summaryType">Armário</span></p>
+          <p><strong>Material:</strong> <span id="summaryMaterial">MDF Fosco</span></p>
+          <p><strong>Dimensões:</strong> <span id="summaryDimensions">120x180x45cm</span></p>
+          <p><strong>Chapas necessárias:</strong> <span id="summarySheets">3 chapas</span></p>
+          <p><strong>Custo estimado:</strong> <span id="summaryPrice">R$ 540,00</span></p>
+        </div>
+        <div class="config-actions">
+          <button class="btn-secondary" id="saveProject">Salvar Projeto</button>
+          <button class="btn-primary" id="sendWhatsapp">Enviar pelo WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ai-generator" id="ai">
+  <div class="section-header">
+    <h2>Assistente de Projeto com IA</h2>
+    <p>Converse com o assistente para receber recomendações profissionais de móveis, materiais e imagens de projeto.</p>
+  </div>
+  <div class="ai-grid">
+    <div class="ai-form">
+      <div class="ai-chat-header">
+        <h3>Chat profissional</h3>
+        <p>Faça perguntas sobre seu móvel e receba uma resposta clara, técnica e preparada para orçamento.</p>
+      </div>
+      <div class="ai-chat-window" id="aiChatWindow">
+        <div class="ai-message assistant">
+          <div class="message-label">Assistente</div>
+          <div>Olá! Descreva seu projeto ou faça uma pergunta, e eu ajudarei a transformar sua ideia em um layout de móvel profissional.</div>
+        </div>
+      </div>
+      <label for="aiPrompt">Escreva sua mensagem</label>
+      <textarea id="aiPrompt" placeholder="Ex: Preciso de um armário embutido para quarto, acabamento branco fosco, espaço para sapatos e cabides" rows="5"></textarea>
+      <div class="ai-actions">
+        <button class="btn-secondary" type="button" id="useExample">Usar exemplo</button>
+        <button class="btn-secondary" type="button" id="clearChat">Limpar chat</button>
+        <button class="btn-primary" type="button" id="generateResponse">Enviar ao assistente</button>
+      </div>
+      <div class="ai-notes">
+        <h4>Exemplos de prompts</h4>
+        <ul>
+          <li>Armário para quarto com portas de correr, prateleiras internas e nichos para sapatos.</li>
+          <li>Estante para sala com espaço para TV, nichos decorativos e acabamento em carvalho.</li>
+          <li>Painel de TV moderno preto fosco com nichos embutidos e iluminação indireta.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ai-output">
+      <div class="ai-output-header">
+        <h3>Imagem do projeto</h3>
+        <p>Gerencie as amostras visuais com base nas especificações do chat.</p>
+      </div>
+      <div class="ai-cards" id="aiCards">
+        <div class="ai-card placeholder">
+          <div class="ai-card-image"></div>
+          <div class="ai-card-content">
+            <h4>Exemplo de projeto</h4>
+            <p>Depois de conversar com o assistente, clique em "Gerar imagem do projeto" para criar uma amostra visual.</p>
+          </div>
+        </div>
+      </div>
+      <div class="ai-samples">
+        <h4>Pontos de amostra</h4>
+        <div class="sample-list">
+          <span>Acabamento fosco</span>
+          <span>Portas de correr</span>
+          <span>Iluminação LED</span>
+          <span>Nichos funcionais</span>
+          <span>Design ergonômico</span>
+          <span>Acabamento premium</span>
+        </div>
+      </div>
+      <div class="ai-actions extra">
+        <button class="btn-primary" type="button" id="generateImage">Gerar imagem do projeto</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="catalog" id="catalog">
+  <div class="section-header">
+    <h2>Catálogo de materiais prontos</h2>
+    <p>Seleção atualizada de MDF, melamina, texturizados e acabamentos premium para 2026.</p>
+    <span class="catalog-update">Atualizado em 2026</span>
+  </div>
+  <div class="catalog-grid">
+    <div class="catalog-card">
+      <span class="catalog-label">MDF Fosco</span>
+      <h3>Chapa 18mm</h3>
+      <p>Acabamento liso, resistente e fácil de aplicar em móveis planejados.</p>
+    </div>
+    <div class="catalog-card">
+      <span class="catalog-label">Melamina</span>
+      <h3>Chapa texturizada</h3>
+      <p>Texturas modernas para gavetas, portas e painéis decorativos.</p>
+    </div>
+    <div class="catalog-card">
+      <span class="catalog-label">Texturizado</span>
+      <h3>Acabamento premium</h3>
+      <p>Ideal para áreas de destaque, com resistência a riscos e impacto.</p>
+    </div>
+    <div class="catalog-card">
+      <span class="catalog-label">Ultra Premium</span>
+      <h3>Acabamento alto brilho</h3>
+      <p>Visual sofisticado com durabilidade e resistência à umidade.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-header">
+    <h2>Sobre a DMP PRO</h2>
+    <p>Oferecemos projetos de móveis personalizados com cálculo automático de material, catálogo atualizado e atendimento direto via WhatsApp.</p>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="section-header">
+    <h2>Projetos recentes</h2>
+    <p>Veja exemplos de móveis planejados, armários e painéis que entregamos com acabamento premium.</p>
+  </div>
+  <div class="projects-grid">
+    <div class="project"><h3>Armário de cozinha</h3><p>Design funcional com múltiplas prateleiras.</p></div>
+    <div class="project"><h3>Estante modular</h3><p>Modelo versátil para sala e escritório.</p></div>
+    <div class="project"><h3>Mesa de jantar</h3><p>Top em MDF com estrutura reforçada.</p></div>
+    <div class="project"><h3>Painel de TV</h3><p>Visual premium com iluminação indireta.</p></div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="section-header">
+    <h2>Portfólio de Projetos Realizados</h2>
+    <p>Conheça alguns dos nossos trabalhos realizados com dedicação e qualidade premium.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <div class="gallery-image kitchen-bg">
+        <span class="gallery-label">Cozinha Planejada</span>
+      </div>
+      <div class="gallery-info">
+        <h3>Cozinha Gourmet 8m²</h3>
+        <p><strong>Cliente:</strong> Família Silva<br>
+        <strong>Material:</strong> MDF Fosco 18mm<br>
+        <strong>Acabamento:</strong> Branco neve<br>
+        <strong>Recursos:</strong> Iluminação LED, gavetas soft-close, bancada em quartzo</p>
+        <div class="project-details">
+          <span class="detail-tag">Entregue em 25 dias</span>
+          <span class="detail-tag">Garantia 2 anos</span>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-image tv-bg">
+        <span class="gallery-label">Sala de Estar</span>
+      </div>
+      <div class="gallery-info">
+        <h3>Painel de TV 3.5m</h3>
+        <p><strong>Cliente:</strong> Escritório Santos<br>
+        <strong>Material:</strong> Melamina Carvalho<br>
+        <strong>Acabamento:</strong> Verniz PU<br>
+        <strong>Recursos:</strong> Nichos para som, iluminação indireta, prateleiras moduláveis</p>
+        <div class="project-details">
+          <span class="detail-tag">Entregue em 15 dias</span>
+          <span class="detail-tag">Instalação incluída</span>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-image office-bg">
+        <span class="gallery-label">Home Office</span>
+      </div>
+      <div class="gallery-info">
+        <h3>Estante Organizada 2.8m</h3>
+        <p><strong>Cliente:</strong> Dr. Roberto Lima<br>
+        <strong>Material:</strong> MDF Texturizado<br>
+        <strong>Acabamento:</strong> Wenge fosco<br>
+        <strong>Recursos:</strong> Sistema organizacional, portas pivotantes, gavetas para arquivos</p>
+        <div class="project-details">
+          <span class="detail-tag">Entregue em 20 dias</span>
+          <span class="detail-tag">Suporte pós-venda</span>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-image bedroom-bg">
+        <span class="gallery-label">Quarto</span>
+      </div>
+      <div class="gallery-info">
+        <h3>Suite Completa 4.2m</h3>
+        <p><strong>Cliente:</strong> Família Costa<br>
+        <strong>Material:</strong> Ultra Premium<br>
+        <strong>Acabamento:</strong> Grafite brilhante<br>
+        <strong>Recursos:</strong> Guarda-roupa 4 portas, cabeceira, criados-mudos, sapateira</p>
+        <div class="project-details">
+          <span class="detail-tag">Entregue em 35 dias</span>
+          <span class="detail-tag">Projeto 3D incluído</span>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-image corporate-bg">
+        <span class="gallery-label">Corporativo</span>
+      </div>
+      <div class="gallery-info">
+        <h3>Recepção Empresarial</h3>
+        <p><strong>Cliente:</strong> TechStart Solutions<br>
+        <strong>Material:</strong> MDF Fosco<br>
+        <strong>Acabamento:</strong> Branco institucional<br>
+        <strong>Recursos:</strong> Balcão recepção, painel informativo, mobiliário executivo</p>
+        <div class="project-details">
+          <span class="detail-tag">Entregue em 28 dias</span>
+          <span class="detail-tag">Garantia estendida</span>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-image gourmet-bg">
+        <span class="gallery-label">Área Gourmet</span>
+      </div>
+      <div class="gallery-info">
+        <h3>Bar e Cozinha Americana</h3>
+        <p><strong>Cliente:</strong> Residencial Oliveira<br>
+        <strong>Material:</strong> Melamina<br>
+        <strong>Acabamento:</strong> Carvalho natural<br>
+        <strong>Recursos:</strong> Bar alto, adega climatizada, despensa organizada</p>
+        <div class="project-details">
+          <span class="detail-tag">Entregue em 22 dias</span>
+          <span class="detail-tag">Medidas especiais</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="stat"><h2>+500</h2><p>Projetos entregues</p></div>
+  <div class="stat"><h2>+5</h2><p>Anos de experiência</p></div>
+  <div class="stat"><h2>100%</h2><p>Clientes satisfeitos</p></div>
+</section>
+
+<section class="testimonials">
+  <div class="section-header">
+    <h2>Depoimentos</h2>
+  </div>
+  <div class="testimonial-grid">
+    <div class="testimonial"><p>“Qualidade absurda e atendimento impecável.”</p><h4>Eduardo Costa</h4></div>
+    <div class="testimonial"><p>“Projeto premium e acabamento perfeito.”</p><h4>Wandecelio Costa</h4></div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="section-header">
+    <h2>Perguntas Frequentes</h2>
+    <p>Tire suas dúvidas sobre nossos serviços e processos.</p>
+  </div>
+  <div class="faq-grid">
+    <div class="faq-item">
+      <h3>Quanto tempo leva para fazer um móvel sob medida?</h3>
+      <p>O prazo médio é de 15 a 30 dias úteis, dependendo da complexidade do projeto e disponibilidade de materiais.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Vocês fazem instalação?</h3>
+      <p>Sim, oferecemos serviço completo de instalação com nossa equipe especializada em todo o território nacional.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Qual é a garantia dos móveis?</h3>
+      <p>Oferecemos garantia de 2 anos contra defeitos de fabricação e 1 ano para componentes como dobradiças e puxadores.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Posso personalizar cores e acabamentos?</h3>
+      <p>Sim, trabalhamos com ampla gama de cores, texturas e acabamentos. Consulte nosso catálogo para opções disponíveis.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Fazem orçamento sem compromisso?</h3>
+      <p>Sim, todos os orçamentos são gratuitos e sem compromisso. Entre em contato para solicitar o seu.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Trabalham com projetos comerciais?</h3>
+      <p>Sim, atendemos empresas, escritórios, lojas e estabelecimentos comerciais com soluções personalizadas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-header">
+    <h2>Entre em Contato</h2>
+    <p>Preencha o formulário abaixo ou entre em contato diretamente pelo WhatsApp.</p>
+  </div>
+  <div class="contact-grid">
+    <form class="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Nome *</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Telefone</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+        <div class="form-group">
+          <label for="subject">Assunto</label>
+          <select id="subject" name="subject">
+            <option value="orcamento">Solicitar Orçamento</option>
+            <option value="projeto">Consultoria de Projeto</option>
+            <option value="duvida">Dúvida Geral</option>
+            <option value="visita">Agendar Visita</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="message">Mensagem *</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Descreva seu projeto ou dúvida..."></textarea>
+      </div>
+      <button type="submit" class="btn-primary">Enviar Mensagem</button>
+    </form>
+    <div class="contact-info">
+      <div class="contact-card">
+        <h3>📱 WhatsApp</h3>
+        <p><a href="https://wa.me/5588921863394" target="_blank" rel="noreferrer">(88) 92186-3394</a></p>
+        <p>Atendimento rápido e direto</p>
+      </div>
+      <div class="contact-card">
+        <h3>📧 E-mail</h3>
+        <p><a href="mailto:contato@dmppro.com">contato@dmppro.com</a></p>
+        <p>Para projetos detalhados</p>
+      </div>
+      <div class="contact-card">
+        <h3>🕒 Horário de Atendimento</h3>
+        <p>Segunda a sexta: 8h às 18h</p>
+        <p>Sábado: 8h às 12h</p>
+      </div>
+      <div class="contact-card">
+        <h3>📍 Localização</h3>
+        <p>São Paulo - SP</p>
+        <p>Atendimento nacional</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Seu projeto merece acabamento premium e entrega rápida.</h2>
+  <a href="https://wa.me/5588921863394" target="_blank" rel="noreferrer">Falar no WhatsApp</a>
+</section>
+</main>
+
+<footer>
+  <div>DMP PRO © 2026</div>
+  <div>contato@dmppro.com</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
